@@ -11,13 +11,13 @@ Content-Type: application/json
 ```
 
 ### ✉️ Request Body
---> Remark :: intro/outro - 0 body - 1
---> request_n :: 1..6 (총 6개의 request)
---> counter :: 0부터 시작
---> selected_choreo_id :: intro는 없으므로 "X"를 명시적으로 넣어줄 것
+--> Remark :: intro/outro - 0 body - 1 <br>
+--> request_n :: 1..6 (총 6개의 request)<br>
+--> counter :: 0부터 시작<br>
+--> selected_choreo_id :: intro는 없으므로 "X"를 명시적으로 넣어줄 것<br><br>
 
 
-Intro (노래 구간 선택하고 다음 페이지로 넘어갈 때 = 첫 안무 선택 시 보내는 요청)
+Intro (노래 구간 선택하고 다음 페이지로 넘어갈 때 = 첫 안무 선택 시 보내는 요청)<br>
 ** selected_choreo_id : "X" / remark : 0
 ```json
 {
@@ -41,7 +41,7 @@ Body
 ```
 
 Outro (마지막 단계)
-** remark 0
+** remark 0<br>
 ```json
 {
     "user_id": "faa7de24-2b15-11eb-8221-75022f022667",
