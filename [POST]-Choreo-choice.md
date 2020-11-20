@@ -1,4 +1,4 @@
-## client <------> choleor-audio
+## client <------> choleor-choreo
 ## Audio Choice with youtube url
 
 | METHOD | PATH | DESCRIPTION |
