@@ -29,6 +29,7 @@ Intro (노래 구간 선택하고 다음 페이지로 넘어갈 때 = 첫 안무
 }
 
 ```
+
 Body
 ```json
 {
@@ -40,7 +41,7 @@ Body
 }
 ```
 
-Outro (마지막 단계)
+Outro (마지막 안무 선정 단계)
 ** remark 0<br>
 ```json
 {
@@ -50,6 +51,7 @@ Outro (마지막 단계)
     "remark": 1,
     "request_n": 1 (1..6) 
 }
+
 ```
 ### 📧 Response Header
 ```
@@ -62,7 +64,7 @@ Content-Type: application/octet-stream
 {
     "status": 200,
     "data":{
-             1 choreo file (추후 streaming으로 전환)
+             choreo video (추후 streaming으로 전환)
             }
 ```
 
