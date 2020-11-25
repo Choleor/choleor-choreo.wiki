@@ -1,5 +1,5 @@
 ## client <------> choleor-choreo
-## Audio Choice with youtube url
+## Choreography Choice
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
