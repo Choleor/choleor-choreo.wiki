@@ -3,7 +3,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `POST` | /choreo/ | send selected choreo_id for 6 requests |
+| `POST` | /choreo/video | send selected choreo_id for 6 requests |
 
 ### 📧 Request Header
 ```
