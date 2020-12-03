@@ -35,16 +35,8 @@ Content-Type: application/octet-stream
 {
     "status": 200,
     "data":{
-             image
+             "image file"
             }
-```
-
-### 🤦 Access Failure (추후 보완)
-```json
-{
-    "status": 400,
-    "message": "Not found"
-}
 ```
 
 ### 🤦 Internal Server Error
